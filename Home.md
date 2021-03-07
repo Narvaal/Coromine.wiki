@@ -1,4 +1,3 @@
 Welcome to the Coromine wiki!
+aaaaa
 
-
-passei por aki
