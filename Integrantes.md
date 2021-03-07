@@ -44,6 +44,34 @@ https://github.com/Narvaal/Quadrado-Magico
 
 # Nathan Silva Macena
 
+LinkedIn: https://www.linkedin.com/in/nathan-silva-macena-4b6653182
+
+E-mail: nathan.macena@outlook.com.br 
+
+<b>Conhecimentos em:<b>
+ 
+* C/C++;
+* Git;
+* Java;
+* Linux;
+* Python;
+* SQL;
+
+<b>Conhecimentos de Idiomas<b>
+
+* Inglês Intermediário.
+
+<b>Sobre<b>
+    
+* Gosto muito de qualquer assunto relacionado a computação (qualquer um mesmo);
+* Ainda indeciso entre backend ou devops;
+* Bastante interessado em cloud;
+* Perfil de suporte (até em joguinho online ¯\_(ツ)_/¯ ).
+
+<b>Cursos extras<b>
+
+* AWS Academy Cloud Foundations, AWS Academy Graduate.
+
 # Pedro Unello Neto
 
 * Brasileiro, Solteiro, 20 anos, Estudante | Mogi das Cruzes – SP, São Paulo – SP | (11) 97280-5204
