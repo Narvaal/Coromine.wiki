@@ -47,11 +47,16 @@ Cursos extracurriculares:
 # Pedro Unello Neto
 
 * Brasileiro, Solteiro, 20 anos, Estudante | Mogi das Cruzes – SP, São Paulo – SP | (11) 97280-5204
-e-mail  (:) pedro_unello@hotmail.com
+* e-mail  (:) pedro_unello@hotmail.com
 
 Idiomas
 * Inglês Acadêmico
-* Português
+
+Formação
+* Progresso para graduando em Ciência da Computação | pela Universidade Presbiteriana Mackenzie 
+
+Experiências Profissionais
+* :( ....
 
 Sobre
 * Aspirante a artista 3D, definido como um hobbie pessoal, e partindo do amor pelo ato de concretizar ideias, como tal dispondo de conhecimento auto instruído obtido em materiais pela web.
