@@ -4,13 +4,13 @@ A empresa Coromine efetiva em seu dia-a-dia a participação de três membros, t
 <!--ts-->
    * [Alessandro Bezerra Da Silva](#Alessandro-Bezerra-Da-Silva)
    * [Pedro Unello Neto](#Pedro-Unello-Neto)
-   * [Alessandro Bezerra Da Silva](#Alessandro Bezerra Da Silva)
+   * [Nathan Macena Silva](#Nathan Macena Silva)
 <!--te-->
 
 
 
 
-# #Alessandro Bezerra Da Silva
+# Alessandro Bezerra Da Silva
 
 Formação:
 * Graduação -  Ciência da computação - Universidade Presbiteriana Mackenzie(UPM) - 06/08/2019 a 06/08/2023
@@ -43,3 +43,5 @@ Cursos extracurriculares:
 * 3D Digital Arts - Redzero - conclusão 17/06/2017
 
 # Pedro Unello Neto
+
+# Nathan Macena Silva
