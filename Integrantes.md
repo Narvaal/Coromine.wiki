@@ -15,19 +15,19 @@ A empresa Coromine efetiva em seu dia-a-dia a participação de três membros, t
 <b>Formação:</b>
 * Graduação -  Ciência da computação - Universidade Presbiteriana Mackenzie(UPM) - 06/08/2019 a 06/08/2023
 
-Experiência profissional:
+<b>Experiência profissional:</b>
 * hackathon Bradesco 2021
 
-Idiomas:
+<b>Idiomas:</b>
 * Nível Avançado - Inglês
 * Nível Intermediário - Espanhol
 
-Tecnologias:
+<b>Tecnologias:</b>
 * Nível Intermediário - Linguagens de Programação - PYTHON, C,  JAVA , HTML , CSS ,SQL 
 * Nível Intermediário - Office 365
 * Nível Avançado - Photoshop, Illustrator, After Effects, Adobe Premiere
 
-Projetos:
+<b>Projetos:</b>
 * Jogo da vida de Conway - Autômato celular programado inteiramente em C sem utilização de bibliotecas adicionais. Apenas lógica.  
 https://github.com/Narvaal/Game-of-life-in-C  
 * Jogo da velha - Jogo da velha programado em Pygame com um sistema de score e um sistema de player vs computador. 
@@ -35,7 +35,7 @@ https://github.com/Narvaal/Jogo-da-velha-python-
 * Quadro mágico - Verifica se uma matriz é um quadrado mágico. fazendo gui com o usuário. 
 https://github.com/Narvaal/Quadrado-Magico
 
-Cursos extracurriculares:
+<b>Cursos extracurriculares:</b>
 * Curso de Inglês - Wizard - 2018 a 2020 
 * Digital Arts I- Redzero - conclusão 18/02/2016
 * Digital Arts II- Redzero - conclusão 17/06/2017
@@ -49,16 +49,16 @@ Cursos extracurriculares:
 * Brasileiro, Solteiro, 20 anos, Estudante | Mogi das Cruzes – SP, São Paulo – SP | (11) 97280-5204
 * e-mail  (:) pedro_unello@hotmail.com
 
-Idiomas
+<b>Idiomas</b>
 * Inglês Acadêmico
 
-Formação
+<b>Formação</b>
 * Progresso para graduando em Ciência da Computação | pela Universidade Presbiteriana Mackenzie 
 
-Experiências Profissionais
+<b>Experiências Profissionais</b>
 * :( ....
 
-Sobre
+<b>Sobre</b>
 * Aspirante a artista 3D, definido como um hobbie pessoal, e partindo do amor pelo ato de concretizar ideias, como tal dispondo de conhecimento auto instruído obtido em materiais pela web.
 
 * Amante de desenvolvimento de aplicações e jogos, com foco naqueles engendrados na disposição de engines especializadas, ao exemplo, e em gosto pessoal, de Unity, aonde vim por juntar conhecimento sobre C#, ademais a fundamentos e tecnologias que compõem o repertório do desenvolvedor sob tal área. 
