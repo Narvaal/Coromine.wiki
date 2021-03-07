@@ -7,11 +7,11 @@ A empresa Coromine efetiva em seu dia-a-dia a participação de três membros, t
      - https://github.com/Narvaal
      <br>
    * [Nathan Silva Macena](#Nathan-Silva-Macena)
-     <br>
+     <br><br>
      - https://github.com/An-225
      <br>
    * [Pedro Unello Neto](#Pedro-Unello-Neto)
-     <br>
+     <br><br>
      - https://github.com/PedroUnello
      <br>
 <!--te-->
