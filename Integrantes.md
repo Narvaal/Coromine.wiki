@@ -81,10 +81,10 @@ E-mail: nathan.macena@outlook.com.br
 * Inglês Acadêmico
 
 <b>Formação</b>
-* Progresso para graduando em Ciência da Computação | pela Universidade Presbiteriana Mackenzie 
+* Progresso para graduando em Ciência da Computação | Universidade Presbiteriana Mackenzie 
 
 <b>Experiências Profissionais</b>
-* :( ....
+* :sob: ....
 
 <b>Sobre</b>
 * Aspirante a artista 3D, definido como um hobbie pessoal, e partindo do amor pelo ato de concretizar ideias, como tal dispondo de conhecimento auto instruído obtido em materiais pela web.
