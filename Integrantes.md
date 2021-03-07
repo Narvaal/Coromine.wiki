@@ -3,8 +3,8 @@ A empresa Coromine efetiva em seu dia-a-dia a participação de três membros, t
 # Lista de membros 
 <!--ts-->
    * [Alessandro Bezerra Da Silva](#Alessandro-Bezerra-Da-Silva)
-   * [Pedro Unello Neto](#Pedro-Unello-Neto)
    * [Nathan Silva Macena](#Nathan-Silva-Macena)
+   * [Pedro Unello Neto](#Pedro-Unello-Neto)
 <!--te-->
 
 
@@ -42,6 +42,6 @@ Cursos extracurriculares:
 * Efeitos Visuais - Redzero - conclusão 17/06/2017
 * 3D Digital Arts - Redzero - conclusão 17/06/2017
 
-# Pedro Unello Neto
-
 # Nathan Silva Macena
+
+# Pedro Unello Neto
