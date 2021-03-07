@@ -4,8 +4,9 @@ o aluguel de equipamentos para mineração. Como tal, abaixo deste excerto, tem-
 Em anexo:
 
 ----------------------------------------------------------------------------------------------------------------------------------------------
-
+______________________________________________________________________________________________________________________________________________
 Alessandro Bezerra Da Silva
+
 Formação:
 * Graduação -  Ciência da computação - Universidade Presbiteriana Mackenzie(UPM) - 06/08/2019 a 06/08/2023
 
