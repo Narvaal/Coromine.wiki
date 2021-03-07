@@ -41,7 +41,7 @@ A empresa Coromine efetiva em seu dia-a-dia a participação de três membros, t
 https://github.com/Narvaal/Game-of-life-in-C  
 * Jogo da velha - Jogo da velha programado em Pygame com um sistema de score e um sistema de player vs computador. 
 https://github.com/Narvaal/Jogo-da-velha-python-
-* Quadro mágico - Verifica se uma matriz é um quadrado mágico. fazendo gui com o usuário. 
+* Quadro mágico - Verifica se uma matriz é um quadrado mágico. fazendo gui com o usuário.<br></br>
 https://github.com/Narvaal/Quadrado-Magico
 
 <b>Cursos extracurriculares:</b>
