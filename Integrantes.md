@@ -45,3 +45,21 @@ Cursos extracurriculares:
 # Nathan Silva Macena
 
 # Pedro Unello Neto
+
+* Brasileiro, Solteiro, 20 anos, Estudante | Mogi das Cruzes – SP, São Paulo – SP | (11) 97280-5204
+e-mail  (:) pedro_unello@hotmail.com
+
+Idiomas
+* Inglês Acadêmico
+* Português
+
+Sobre
+* Aspirante a artista 3D, definido como um hobbie pessoal, e partindo do amor pelo ato de concretizar ideias, como tal dispondo de conhecimento auto instruído obtido em materiais pela web.
+
+* Amante de desenvolvimento de aplicações e jogos, com foco naqueles engendrados na disposição de engines especializadas, ao exemplo, e em gosto pessoal, de Unity, aonde vim por juntar conhecimento sobre C#, ademais a fundamentos e tecnologias que compõem o repertório do desenvolvedor sob tal área. 
+
+* Versado em POO, compondo reportório por utilizar e estruturar código fundamentalmente em linguagens como C++, C#, Python.
+
+* Principiante em artes 2D com foco na compreensão de artes dispostas em padrões geométricos, como aquelas fundamentadas em Pixel, Trixel, Hexel.
+
+* Focado em aprender sobre, como já composto nos anteriores excertos, tecnologias e fundamentos da composição de aplicativos e jogos (arte 3D e 2D, modelagem, POO, Engines especializadas), ademais a tecnologias que, como de grande conhecimento, são de indubitável presença no âmbito profissional do técnico computacional e do desenvolvedor.
