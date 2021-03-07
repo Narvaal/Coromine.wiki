@@ -4,7 +4,7 @@ o aluguel de equipamentos para mineração. Como tal, abaixo deste excerto, tem-
 # Lista de membros 
 <!--ts-->
    * [Alessandro Bezerra Da Silva](#Alessandro-Bezerra-Da-Silva)
-   * [Pedro Unello Neto](#Pedro Unello Neto)
+   * [Pedro Unello Neto](#Pedro-Unello-Neto)
    * [Alessandro Bezerra Da Silva](#Alessandro Bezerra Da Silva)
 <!--te-->
 
