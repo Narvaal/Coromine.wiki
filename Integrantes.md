@@ -5,7 +5,7 @@ Em anexo:
 
 # Lista de membros 
 <!--ts-->
-   * [Alessandro Bezerra Da Silva](#Alessandro Bezerra Da Silva)
+   * [Alessandro Bezerra Da Silva](#Alessandro-Bezerra-Da-Silva)
    * [Pedro](#Pedro)
    * [Alessandro Bezerra Da Silva](#Alessandro Bezerra Da Silva)
 <!--te-->
@@ -13,7 +13,7 @@ Em anexo:
 
 
 
-# Alessandro Bezerra Da Silva
+# #Alessandro-Bezerra-Da-Silva
 
 Formação:
 * Graduação -  Ciência da computação - Universidade Presbiteriana Mackenzie(UPM) - 06/08/2019 a 06/08/2023
