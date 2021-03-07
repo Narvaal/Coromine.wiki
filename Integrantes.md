@@ -12,7 +12,7 @@ A empresa Coromine efetiva em seu dia-a-dia a participação de três membros, t
 
 # Alessandro Bezerra Da Silva
 
-Formação:
+<b>Formação:</b>
 * Graduação -  Ciência da computação - Universidade Presbiteriana Mackenzie(UPM) - 06/08/2019 a 06/08/2023
 
 Experiência profissional:
