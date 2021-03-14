@@ -27,6 +27,7 @@ Em concomitância a isto, no ato de analisar o cenário de negócio, é passíve
 
 <img src = "Elementos.jpg" width="40%" height="40%">
 <img src = "Elementos-Atividades.jpg" width="40%" height="40%">
+<br></br>
 <img src = "Atividades-Info.jpg" width="40%" height="40%">
 
 ## Fluxo das Atividades
