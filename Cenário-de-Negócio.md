@@ -26,4 +26,5 @@ Em concomitância a isto, no ato de analisar o cenário de negócio, é passíve
 !placeholder!
 
 ## Fluxo das Atividades
-!placeholder!
+<br>
+<img src = "fluxo.jpg" width="450px" height="450px">
