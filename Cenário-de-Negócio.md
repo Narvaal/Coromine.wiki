@@ -17,11 +17,11 @@ A difusão da tecnologia, por mais que esteja sempre presente, não abstém a qu
 
 Em concomitância a isto, no ato de analisar o cenário de negócio, é passível que se entenda fatores como... 
 
-### Na análise <b>SWOT</b>:
+### Os dispostos em uma análise <b>SWOT</b>:
 !placeholder!
 
 
-### Assim como na análise <b>PESTEL</b>
+### Assim como em uma análise <b>PESTEL</b>
 !placeholder!
 
 ## Fronteiras do negócio
