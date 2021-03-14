@@ -14,3 +14,5 @@ Em concomitância a isto, no ato de analisar o cenário de negócio, é passíve
 
 ## Fronteiras do negócio
 !placeholder!
+
+## Fluxo das Atividades
