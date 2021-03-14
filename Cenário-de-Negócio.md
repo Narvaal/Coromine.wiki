@@ -31,4 +31,4 @@ Em concomitância a isto, no ato de analisar o cenário de negócio, é passíve
 
 ## Fluxo das Atividades
 <br>
-<img src = "Fluxo.jpg" width="450px" height="450px">
+<img src = "fluxo.jpg" width="450px" height="450px">
