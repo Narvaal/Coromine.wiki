@@ -26,6 +26,7 @@ Em concomitância a isto, no ato de analisar o cenário de negócio, é passíve
 ## Fronteiras do negócio
 
 <img src = "Elementos.jpg" width="40%" height="40%">
+<br></br>
 <img src = "Elementos-Atividades.jpg" width="40%" height="40%">
 <br></br>
 <img src = "Atividades-Info.jpg" width="40%" height="40%">
