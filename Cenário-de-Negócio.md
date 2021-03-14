@@ -16,15 +16,19 @@ A difusão da tecnologia, por mais que esteja sempre presente, não abstém a qu
 Em concomitância a isto, no ato de analisar o cenário de negócio, é passível que se entenda fatores como... 
 
 ### Os dispostos em uma análise <b>SWOT</b>:
-!placeholder!
 
+<img src = "SWOT.jpg" width="450px" height="450px">
 
 ### Assim como em uma análise <b>PESTEL</b>
-!placeholder!
+
+<img src = "PESTEL.jpg" width="450px" height="450px">
 
 ## Fronteiras do negócio
-!placeholder!
+
+<img src = "Elementos.jpg" width="450px" height="450px">
+<img src = "Elementos-Atividades.jpg" width="450px" height="450px">
+<img src = "Atividades-Info.jpg" width="450px" height="450px">
 
 ## Fluxo das Atividades
 <br>
-<img src = "fluxo.jpg" width="450px" height="450px">
+<img src = "Fluxo.jpg" width="450px" height="450px">
