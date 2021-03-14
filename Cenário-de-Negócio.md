@@ -17,20 +17,20 @@ Em concomitância a isto, no ato de analisar o cenário de negócio, é passíve
 
 ### Os dispostos em uma análise <b>SWOT</b>:
 
-<img src = "SWOT.jpg" width="40%" height="40%">
+<img src = "SWOT.jpg" width="60%" height="60%">
 
 ### Assim como em uma análise <b>PESTEL</b>
 
-<img src = "PESTEL.jpg" width="40%" height="40%">
+<img src = "PESTEL.jpg" width="60%" height="60%">
 
 ## Fronteiras do negócio
 
-<img src = "Elementos.jpg" width="40%" height="40%">
+<img src = "Elementos.jpg" width="60%" height="60%">
 <br></br>
-<img src = "Elementos-Atividades.jpg" width="40%" height="40%">
+<img src = "Elementos-Atividades.jpg" width="60%" height="60%">
 <br></br>
-<img src = "Atividades-Info.jpg" width="40%" height="40%">
+<img src = "Atividades-Info.jpg" width="60%" height="60%">
 
 ## Fluxo das Atividades
 <br>
-<img src = "fluxo.jpg" width="40%" height="40%">
+<img src = "fluxo.jpg" width="60%" height="60%">
