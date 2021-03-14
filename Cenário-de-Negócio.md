@@ -1,5 +1,3 @@
-# Cenário de negócio
-
 <!--ts-->
    * [O cenário em que se encontra](#O-cenário-em-que-se-encontra)
      <br>
