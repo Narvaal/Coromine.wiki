@@ -1,8 +1,6 @@
 <!--ts-->
    # Temas
    * [O cenário em que se encontra](#O-cenário-em-que-se-encontra)
-   * [SWOT](#Os-dispostos-em-uma-análise-SWOT)
-   * [PESTEL](#Assim-como-em-uma-análise-PESTEL)
    * [Fronteiras do negócio](#Fronteiras-do-negócio)
    * [Fluxo das Atividades](#Fluxo-das-Atividades)
 
@@ -13,11 +11,11 @@ A difusão da tecnologia, por mais que esteja sempre presente, não abstém a qu
 
 Em concomitância a isto, no ato de analisar o cenário de negócio, é passível que se entenda fatores como... 
 
-# Os dispostos em uma análise SWOT
+## Os dispostos em uma análise SWOT
 
 <img src = "SWOT.jpg" width="60%" height="60%">
 
-# Assim como em uma análise PESTEL
+## Assim como em uma análise PESTEL
 
 <img src = "PESTEL.jpg" width="60%" height="60%">
 
