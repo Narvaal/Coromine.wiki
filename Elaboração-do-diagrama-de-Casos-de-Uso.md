@@ -1,7 +1,6 @@
 <!--ts-->
    # Casos de Uso 
    * [Diagrama de Caso de Uso](#Diagrama-de-Caso-de-Uso )
-   * [Análise cenário de negócio](#Análise-cenário-de-negócio)
    * [Atores envolvidos](#Atores-envolvidos)
    * [Hierarquia processos](#Hierarquia-processos)
    * [Caso de uso](#Caso-de-uso)
@@ -11,8 +10,6 @@
 
 # Diagrama de Caso de Uso 
 <img src ="Diagrama-1.jpg" width = 90% hight = 90%>
-
-# Análise cenário de negócio
 
 # Atores envolvidos
 <img  src =https://cdn.discordapp.com/attachments/818198005211594752/822951666193268807/unknown.png width = 50% hight = 50%>
