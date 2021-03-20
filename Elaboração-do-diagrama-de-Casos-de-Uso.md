@@ -10,7 +10,7 @@
 <!--te-->
 
 # Diagrama de Caso de Uso 
-<img src =https://cdn.discordapp.com/attachments/818198005211594752/822950235101200444/unknown.png width = 50% hight = 50%>
+<img src =https://cdn.discordapp.com/attachments/818198005211594752/822950235101200444/unknown.png width = 90% hight = 90%>
 
 # Análise cenário de negócio
 
@@ -21,7 +21,7 @@
 <img  src =https://cdn.discordapp.com/attachments/818198005211594752/822950490982973450/unknown.png width = 50% hight = 50%>
 
 # Caso de uso
-<img  src =https://cdn.discordapp.com/attachments/818198005211594752/822950662638927892/unknown.png width = 50% hight = 50%>  
+<img  src =https://cdn.discordapp.com/attachments/818198005211594752/822950662638927892/unknown.png width = 90% hight = 90%>  
 
 # Dicionário 
 <img src= https://cdn.discordapp.com/attachments/818198005211594752/822950747527315487/unknown.png width = 50% hight = 50%> 
