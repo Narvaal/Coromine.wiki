@@ -11,11 +11,15 @@
 
 # Alessandro Bezerra Da Silva
 ## Solicitar cadastro
+
 ### Descrição:
+<img src=https://cdn.discordapp.com/attachments/818198005211594752/823334483365330954/unknown.png hight = 50% width = 50%>
 
 ### Fluxo principal:
+<img src=https://cdn.discordapp.com/attachments/818198005211594752/823334630265454642/unknown.png hight = 50% width = 50%>
 
 ### Fluxos alternativos:
+<img src=https://cdn.discordapp.com/attachments/818198005211594752/823334699564924958/unknown.png hight = 50% width = 50%>
 
 ## Validar cadastro
 ### Descrição:
