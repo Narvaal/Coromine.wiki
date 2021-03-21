@@ -7,10 +7,13 @@ img {
 
 # Especificação de Cenário de Caso de Uso
 ## Casos de uso:
+### Alessandro Bezerra Da Silva
 *   [Solicitar cadastro](#Solicitar-cadastro)
 *   [Validar cadastro](#Validar-cadastro)
+### Nathan Silva Macena
 *   [Solicitar equipamento](#Solicitar-equipamento)
 *   [Realizar solicitação de equipamento](#Realizar-solicitação-de-equipamento)
+### Pedro Unello Neto
 *   [Solicitar recolhimento](#Solicitar-recolhimento)
 *   [Realizar solicitação de recolhimento](#Realizar-solicitação-de-recolhimento)
 *   [Gerar conta](#Gerar-conta)
