@@ -36,18 +36,29 @@
 ## Solicitar equipamento
 
 ### Descrição:
+<img src = "Solicitar equipamento\Solicitar-Equipamento-Desc.jpg" hight = 50% width = 50%>
 
 ### Fluxo principal:
+<img src = "Solicitar equipamento\Solicitar-Equipamento-Principal.jpg" hight = 50% width = 50%>
 
 ### Fluxos alternativos:
+<img src = "Solicitar equipamento\Solicitar-Equipamento-Alternativo-1.jpg" hight = 50% width = 50%>
 
 ## Realizar Solicitação de Equipamento
 
 ### Descrição:
+<img src = "Realizar solicitação de equipamento\Realizar-Solicitação-Equipamento-Desc.jpg" hight = 50% width = 50%>
 
 ### Fluxo principal:
+<img src = "Realizar solicitação de equipamento\Realizar-Solicitação-Equipamento-Principal.jpg" hight = 50% width = 50%>
+
 
 ### Fluxos alternativos:
+<img src = "Realizar solicitação de equipamento\Realizar-Solicitação-Equipamento-Alternativo-1.jpg" hight = 50% width = 50%>
+<img src = "Realizar solicitação de equipamento\Realizar-Solicitação-Equipamento-Alternativo-2.jpg" hight = 50% width = 50%>
+<img src = "Realizar solicitação de equipamento\Realizar-Solicitação-Equipamento-Alternativo-3.jpg" hight = 50% width = 50%>
+<img src = "Realizar solicitação de equipamento\Realizar-Solicitação-Equipamento-Alternativo-4.jpg" hight = 50% width = 50%>
+
 
 # Pedro Unello Neto
 ## Solicitar recolhimento
