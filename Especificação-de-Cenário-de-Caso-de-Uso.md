@@ -36,10 +36,10 @@
 ## Solicitar equipamento
 
 ### Descrição:
-<img src = "Solicitar equipamento\Solicitar-Equipamento-Desc.jpg" hight = 50% width = 50%>
+<img src = "Solicitar-equipamento\Solicitar-Equipamento-Desc.jpg" height = 50% width = 50%>
 
 ### Fluxo principal:
-<img src = "Solicitar equipamento\Solicitar-Equipamento-Principal.jpg" hight = 50% width = 50%>
+<img src = "Solicitar equipamento\Solicitar-Equipamento-Principal.jpg" height = 50% width = 50%>
 
 ### Fluxos alternativos:
 <img src = "Solicitar equipamento\Solicitar-Equipamento-Alternativo-1.jpg" hight = 50% width = 50%>
