@@ -1,3 +1,10 @@
+img {
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 5px;
+  width: 150px;
+}
+
 # Especificação de Cenário de Caso de Uso
 ## Casos de uso:
 *   [Solicitar cadastro](#Solicitar-cadastro)
@@ -36,18 +43,18 @@
 ## Solicitar equipamento
 
 ### Descrição:
-<img src = "\Solicitar-equipamento\Solicitar-Equipamento-Desc.jpg" height = 50% width = 50%>
+<img src = "https://cdn.discordapp.com/attachments/818198005211594752/823343287129342053/Solicitar-Equipamento-Desc.jpg" height = 50% width = 50%>
 
 ### Fluxo principal:
-<img src = "Solicitar equipamento\Solicitar-Equipamento-Principal.jpg" height = 50% width = 50%>
+<img src = "https://cdn.discordapp.com/attachments/818198005211594752/823343306544644146/Solicitar-Equipamento-Principal.jpg" height = 50% width = 50%>
 
 ### Fluxos alternativos:
-<img src = "Solicitar equipamento\Solicitar-Equipamento-Alternativo-1.jpg" height = 50% width = 50%>
+<img src = "https://cdn.discordapp.com/attachments/818198005211594752/823343320561877002/Solicitar-Equipamento-Alternativo-1.jpg" height = 50% width = 50%>
 
 ## Realizar Solicitação de Equipamento
 
 ### Descrição:
-<img src = "Realizar solicitação de equipamento\Realizar-Solicitação-Equipamento-Desc.jpg" height = 50% width = 50%>
+<img src = "https://cdn.discordapp.com/attachments/818198005211594752/823343340241027072/Realizar-Solicitacao-Equipamento-Desc.jpg" height = 50% width = 50%>
 
 ### Fluxo principal:
 <img src = "Realizar solicitação de equipamento\Realizar-Solicitação-Equipamento-Principal.jpg" height = 50% width = 50%>
