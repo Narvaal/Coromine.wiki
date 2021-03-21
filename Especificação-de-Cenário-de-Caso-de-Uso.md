@@ -1,3 +1,14 @@
+# Especificação de Cenário de Caso de Uso
+## Casos de uso:
+*   [Solicitar cadastro](##Solicitar-cadastro)
+*   [Validar cadastro](##Validar-cadastro)
+*   [Solicitar equipamento](##Solicitar-equipamento)
+*   [Realizar solicitação de equipamento](##Realizar-solicitação-de-equipamento)
+*   [Solicitar recolhimento](##Solicitar-recolhimento)
+*   [Realizar solicitação de recolhimento](##Realizar-solicitação-de-recolhimento)
+*   [Gerar conta](##Gerar-conta)
+*   [Realizar inspeção](##Realizar-inspeção)
+
 # Alessandro Bezerra Da Silva
 ## Solicitar cadastro
 ### Descrição:
