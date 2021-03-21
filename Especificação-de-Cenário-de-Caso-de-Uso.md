@@ -57,14 +57,14 @@ img {
 <img src = "https://cdn.discordapp.com/attachments/818198005211594752/823343340241027072/Realizar-Solicitacao-Equipamento-Desc.jpg" height = 50% width = 50%>
 
 ### Fluxo principal:
-<img src = "Realizar solicitação de equipamento\Realizar-Solicitação-Equipamento-Principal.jpg" height = 50% width = 50%>
+<img src = "https://cdn.discordapp.com/attachments/818198005211594752/823343353814319114/Realizar-Solicitacao-Equipamento-Principal.jpg" height = 50% width = 50%>
 
 
 ### Fluxos alternativos:
-<img src = "Realizar solicitação de equipamento\Realizar-Solicitação-Equipamento-Alternativo-1.jpg" height = 50% width = 50%>
-<img src = "Realizar solicitação de equipamento\Realizar-Solicitação-Equipamento-Alternativo-2.jpg" height = 50% width = 50%>
-<img src = "Realizar solicitação de equipamento\Realizar-Solicitação-Equipamento-Alternativo-3.jpg" height = 50% width = 50%>
-<img src = "Realizar solicitação de equipamento\Realizar-Solicitação-Equipamento-Alternativo-4.jpg" height = 50% width = 50%>
+<img src = "https://cdn.discordapp.com/attachments/818198005211594752/823343379358023700/Realizar-Solicitacao-Equipamento-Alternativo-1.jpg" height = 50% width = 50%>
+<img src = "https://cdn.discordapp.com/attachments/818198005211594752/823343390825119744/Realizar-Solicitacao-Equipamento-Alternativo-2.jpg" height = 50% width = 50%>
+<img src = "https://cdn.discordapp.com/attachments/818198005211594752/823343402053009468/Realizar-Solicitacao-Equipamento-Alternativo-3.jpg" height = 50% width = 50%>
+<img src = "https://cdn.discordapp.com/attachments/818198005211594752/823343415462330448/Realizar-Solicitacao-Equipamento-Alternativo-4.jpg" height = 50% width = 50%>
 
 
 # Pedro Unello Neto
