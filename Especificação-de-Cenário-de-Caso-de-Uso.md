@@ -72,29 +72,44 @@ img {
 
 # Pedro Unello Neto
 ## Solicitar recolhimento
+
 ### Descrição:
+<img src = "https://cdn.discordapp.com/attachments/818198005211594752/823343635314901042/unknown.png" height = 50% width = 50%>
 
 ### Fluxo principal:
+<img src = "https://cdn.discordapp.com/attachments/818198005211594752/823343754131144744/unknown.png" height = 50% width = 50%>
 
 ### Fluxos alternativos:
+<img src = "https://cdn.discordapp.com/attachments/818198005211594752/823343814138920970/unknown.png" height = 50% width = 50%>
 
 ## Realizar solicitação de recolhimento
 ### Descrição:
+<img src = "https://cdn.discordapp.com/attachments/818198005211594752/823343890526502922/unknown.png" height = 50% width = 50%>
 
 ### Fluxo principal:
+<img src = "https://cdn.discordapp.com/attachments/818198005211594752/823344289572061194/unknown.png" height = 50% width = 50%>
 
 ### Fluxos alternativos:
+<img src = "https://cdn.discordapp.com/attachments/818198005211594752/823344428596854834/unknown.png" height = 50% width = 50%>
+<img src = "https://cdn.discordapp.com/attachments/818198005211594752/823344532892287006/unknown.png" height = 50% width = 50%>
 
 ## Gerar conta
 ### Descrição:
+<img src = "https://cdn.discordapp.com/attachments/818198005211594752/823344604853829642/unknown.png" height = 50% width = 50%>
 
 ### Fluxo principal:
+<img src = "https://cdn.discordapp.com/attachments/818198005211594752/823344774470959134/unknown.png" height = 50% width = 50%>
 
 ### Fluxos alternativos:
+<img src = "https://cdn.discordapp.com/attachments/818198005211594752/823344837980979200/unknown.png" height = 50% width = 50%>
+<img src = "https://cdn.discordapp.com/attachments/818198005211594752/823344954779631656/unknown.png" height = 50% width = 50%>
 
 ## Realizar inspeção
 ### Descrição:
+<img src = "https://cdn.discordapp.com/attachments/818198005211594752/823345033310371840/unknown.png" height = 50% width = 50%>
 
 ### Fluxo principal:
+<img src = "https://cdn.discordapp.com/attachments/818198005211594752/823345179100315718/unknown.png" height = 50% width = 50%>
 
 ### Fluxos alternativos:
+<img src = "https://cdn.discordapp.com/attachments/818198005211594752/823345225081815070/unknown.png" height = 50% width = 50%>
