@@ -1,9 +1,4 @@
-img {
-  border: 1px solid #ddd;
-  border-radius: 4px;
-  padding: 5px;
-  width: 150px;
-}
+
 
 # Especificação de Cenário de Caso de Uso
 ## Casos de uso:
@@ -74,35 +69,35 @@ img {
 ## Solicitar recolhimento
 
 ### Descrição:
-<img src = "https://cdn.discordapp.com/attachments/818198005211594752/823343635314901042/unknown.png" height = 50% width = 50%>
+<img src = "https://cdn.discordapp.com/attachments/818198005211594752/823347000270520410/unknown.png" height = 50% width = 50%>
 
 ### Fluxo principal:
-<img src = "https://cdn.discordapp.com/attachments/818198005211594752/823343754131144744/unknown.png" height = 50% width = 50%>
+<img src = "https://cdn.discordapp.com/attachments/818198005211594752/823347119955116042/unknown.png" height = 50% width = 50%>
 
 ### Fluxos alternativos:
-<img src = "https://cdn.discordapp.com/attachments/818198005211594752/823343814138920970/unknown.png" height = 50% width = 50%>
+<img src = "https://cdn.discordapp.com/attachments/818198005211594752/823347269502763068/unknown.png" height = 50% width = 50%>
 
 ## Realizar solicitação de recolhimento
 ### Descrição:
-<img src = "https://cdn.discordapp.com/attachments/818198005211594752/823343890526502922/unknown.png" height = 50% width = 50%>
+<img src = "https://cdn.discordapp.com/attachments/818198005211594752/823347368295923722/unknown.png" height = 50% width = 50%>
 
 ### Fluxo principal:
-<img src = "https://cdn.discordapp.com/attachments/818198005211594752/823344289572061194/unknown.png" height = 50% width = 50%>
+<img src = "https://cdn.discordapp.com/attachments/818198005211594752/823347666310266932/unknown.png" height = 50% width = 50%>
 
 ### Fluxos alternativos:
-<img src = "https://cdn.discordapp.com/attachments/818198005211594752/823344428596854834/unknown.png" height = 50% width = 50%>
-<img src = "https://cdn.discordapp.com/attachments/818198005211594752/823344532892287006/unknown.png" height = 50% width = 50%>
+<img src = "https://cdn.discordapp.com/attachments/818198005211594752/823347909277384704/unknown.png" height = 50% width = 50%>
+<img src = "https://cdn.discordapp.com/attachments/818198005211594752/823348043788845066/unknown.png" height = 50% width = 50%>
 
 ## Gerar conta
 ### Descrição:
-<img src = "https://cdn.discordapp.com/attachments/818198005211594752/823344604853829642/unknown.png" height = 50% width = 50%>
+<img src = "https://cdn.discordapp.com/attachments/818198005211594752/823348169169436732/unknown.png" height = 50% width = 50%>
 
 ### Fluxo principal:
-<img src = "https://cdn.discordapp.com/attachments/818198005211594752/823344774470959134/unknown.png" height = 50% width = 50%>
+<img src = "https://cdn.discordapp.com/attachments/818198005211594752/823348331094868018/unknown.png" height = 50% width = 50%>
 
 ### Fluxos alternativos:
 <img src = "https://cdn.discordapp.com/attachments/818198005211594752/823344837980979200/unknown.png" height = 50% width = 50%>
-<img src = "https://cdn.discordapp.com/attachments/818198005211594752/823344954779631656/unknown.png" height = 50% width = 50%>
+<img src = "https://cdn.discordapp.com/attachments/818198005211594752/823348589128450049/unknown.png" height = 50% width = 50%>
 
 ## Realizar inspeção
 ### Descrição:
