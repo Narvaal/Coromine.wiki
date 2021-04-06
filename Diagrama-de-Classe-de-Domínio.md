@@ -9,4 +9,4 @@
 
 ## Dicionário
 
-<!placeholder>
+<img src = "https://media.discordapp.net/attachments/818198005211594752/828794657084407858/unknown.png">
