@@ -85,6 +85,7 @@
 <img src = "https://cdn.discordapp.com/attachments/818198005211594752/823347666310266932/unknown.png" height = 50% width = 50%>
 
 ### Fluxos alternativos:
+<img src = "https://cdn.discordapp.com/attachments/818198005211594752/833738721014448159/unknown.png" hegith = 50% width = 50%>
 <img src = "https://cdn.discordapp.com/attachments/818198005211594752/823347909277384704/unknown.png" height = 50% width = 50%>
 <img src = "https://cdn.discordapp.com/attachments/818198005211594752/823348043788845066/unknown.png" height = 50% width = 50%>
 
