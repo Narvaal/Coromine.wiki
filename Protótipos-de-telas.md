@@ -15,7 +15,12 @@
 # Alessandro Bezerra Da Silva
 
 # Nathan Silva Macena
+## Solicitar equipamento
 
 https://www.figma.com/file/D95JLASDpHOQH7PwdA1vWn/Nathan?node-id=0%3A1
+
+## Realizar solicitação de equipamento
+
+https://www.figma.com/file/D95JLASDpHOQH7PwdA1vWn/Nathan?node-id=1%3A7
 
 # Pedro Unello Neto
