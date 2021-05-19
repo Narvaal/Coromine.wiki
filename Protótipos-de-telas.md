@@ -23,6 +23,8 @@ https://www.figma.com/file/sRlIfePcqQRC4x1U4ZJOYx/Cadastro?node-id=25%3A0
 # Nathan Silva Macena
 ## Solicitar equipamento
 
+![Fluxo principal](Equipamento/Cliente_principal.gif)
+
 https://www.figma.com/file/D95JLASDpHOQH7PwdA1vWn/Nathan?node-id=0%3A1
 
 ## Realizar solicitação de equipamento
