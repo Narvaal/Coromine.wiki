@@ -21,15 +21,33 @@ https://www.figma.com/file/sRlIfePcqQRC4x1U4ZJOYx/Cadastro?node-id=11%3A12
 https://www.figma.com/file/sRlIfePcqQRC4x1U4ZJOYx/Cadastro?node-id=25%3A0
 
 # Nathan Silva Macena
+
 ## Solicitar equipamento
+Link para o protótipo: https://www.figma.com/file/D95JLASDpHOQH7PwdA1vWn/Nathan?node-id=0%3A1
 
-![Fluxo principal](Equipamento/Cliente_principal.gif)
+### Fluxo Principal
+![](Equipamento/Cliente_principal.gif)
 
-https://www.figma.com/file/D95JLASDpHOQH7PwdA1vWn/Nathan?node-id=0%3A1
+### Fluxo Alternativo – Passo 4 – Formulário de solicitação inválido
+![](Equipamento/Cliente_alternativo.gif)
 
 ## Realizar solicitação de equipamento
+Link para o protótipo: https://www.figma.com/file/D95JLASDpHOQH7PwdA1vWn/Nathan?node-id=1%3A7
 
-https://www.figma.com/file/D95JLASDpHOQH7PwdA1vWn/Nathan?node-id=1%3A7
+### Fluxo Principal
+![](Equipamento/Departamento_principal.gif)
+
+### Fluxo Alternativo – Passo 2 – Não há solicitações em estado “Aguardando”
+![](Equipamento/Departamento_alternativo_1.gif)
+
+### Fluxo Alternativo – Passo 5 – Solicitação rejeitada
+![](Equipamento/Departamento_alternativo_2.gif)
+
+### Fluxo Alternativo – Passo 8 – Data prevista de entrega inválida
+![](Equipamento/Departamento_alternativo_3.gif)
+
+### Fluxo Alternativo – Passo 12 – Data de entrega inválida
+![](Equipamento/Departamento_alternativo_4.gif)
 
 # Pedro Unello Neto
 
