@@ -14,6 +14,12 @@
 
 # Alessandro Bezerra Da Silva
 
+## Solicitar cadastro
+https://www.figma.com/file/sRlIfePcqQRC4x1U4ZJOYx/Cadastro?node-id=12%3A2
+
+## Validar cadastro
+https://www.figma.com/file/sRlIfePcqQRC4x1U4ZJOYx/Cadastro?node-id=12%3A2
+
 # Nathan Silva Macena
 ## Solicitar equipamento
 
