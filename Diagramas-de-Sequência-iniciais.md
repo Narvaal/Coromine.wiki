@@ -21,6 +21,7 @@
 # Nathan Silva Macena
 
 ## Solicitar equipamento
+![](https://cdn.discordapp.com/attachments/818198005211594752/846121303849435156/unknown.png)
 
 ## Realizar solicitação de equipamento
 
