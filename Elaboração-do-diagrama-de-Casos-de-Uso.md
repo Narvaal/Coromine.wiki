@@ -18,9 +18,9 @@
 <img  src ="Atores-atividades.jpg" width = 60% hight = 60%>
 
 # Casos de uso
-<img  src ="Casos-de-uso.jpg" width = 90% hight = 90%>  
+<img  src ="Casos-de-uso.jpg" width = 60% hight = 60%>  
 
 # Dicionário 
-<img src= "Atores-descrição.jpg" width = 60% hight = 60%> 
-<img src= "Atividades-descrição.jpg" width = 60% hight = 60%> 
+<img src= "Atores-descricao.jpg" width = 60% hight = 60%> 
+<img src= "Atividades-descricao.jpg" width = 60% hight = 60%> 
 
