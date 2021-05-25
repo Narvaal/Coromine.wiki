@@ -9,18 +9,18 @@
 <!--te-->
 
 # Diagrama de Caso de Uso 
-<img src ="Diagrama-1.jpg" width = 90% hight = 90%>
+<img src ="Diagrama-casos-de-uso.jpg" width = 90% hight = 90%>
 
 # Atores envolvidos
-<img  src =https://cdn.discordapp.com/attachments/818198005211594752/822951666193268807/unknown.png width = 50% hight = 50%>
+<img  src ="Atores.jpg" width = 50% hight = 50%>
 
 # Hierarquia processos 
-<img  src =https://cdn.discordapp.com/attachments/818198005211594752/822950490982973450/unknown.png width = 60% hight = 60%>
+<img  src ="Atores-atividades.jpg" width = 60% hight = 60%>
 
-# Caso de uso
-<img  src ="Diagrama-2.jpg" width = 90% hight = 90%>  
+# Casos de uso
+<img  src ="Casos-de-uso.jpg" width = 90% hight = 90%>  
 
 # Dicionário 
-<img src= https://cdn.discordapp.com/attachments/818198005211594752/822950747527315487/unknown.png width = 60% hight = 60%> 
-<img src= https://cdn.discordapp.com/attachments/818198005211594752/822950960397025350/unknown.png width = 60% hight = 60%> 
+<img src= "Atores-descrição.jpg" width = 60% hight = 60%> 
+<img src= "Atividades-descrição.jpg" width = 60% hight = 60%> 
 
