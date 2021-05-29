@@ -3,23 +3,22 @@
 # Especificação de Cenário de Caso de Uso
 ## Casos de uso:
 ### Alessandro Bezerra Da Silva
-*   [Validar cadastro](#Validar-cadastro)
+*   [Solicitar cadastro](#Solicitar-cadastro)
 ### Nathan Silva Macena
 *   [Atender solicitação de equipamento](#Atender-solicitação-de-equipamento)
 ### Pedro Unello Neto
 *   [Atender solicitação de recolhimento](#Atender-solicitação-de-recolhimento)
 # Alessandro Bezerra Da Silva
 
-## Validar cadastro
+## Solicitar cadastro
 ### Descrição:
-<img src = "Validar-cada-sum.png" height = 50% width = 50%>
+<img src = "Solicitar-cada-sum.png" height = 50% width = 50%>
 
 ### Fluxo principal:
-<img src = "Validar-cada-fp.png" height = 50% width = 50%>
+<img src = "Solicitar-cada-fp.png" height = 50% width = 50%>
 
 ### Fluxos alternativos:
-<img src = "Validar-cada-fa1.png" height = 50% width = 50%>
-<img src = "Validar-cada-fa2.png" height = 50% width = 50%>
+<img src = "Solicitar-cada-fa1.png" height = 50% width = 50%>
 
 # Nathan Silva Macena
 
