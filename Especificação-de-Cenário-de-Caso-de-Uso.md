@@ -48,8 +48,8 @@
 <img src = "Atender-reco-equip-sum.png" height = 50% width = 50%>
 
 ### Fluxo principal:
-<img src = "Atender-reco-equip-fp.png" height = 50% width = 50%>
+<img src = "Atender-reco-equip-fp.PNG" height = 50% width = 50%>
 
 ### Fluxos alternativos:
-<img src = "Atender-reco-equip-fa1.png" hegith = 50% width = 50%>
-<img src = "Atender-reco-equip-fa2.png" height = 50% width = 50%>
+<img src = "Atender-reco-equip-fa1.PNG" hegith = 50% width = 50%>
+<img src = "Atender-reco-equip-fa2.PNG" height = 50% width = 50%>
