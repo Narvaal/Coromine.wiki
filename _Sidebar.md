@@ -17,7 +17,7 @@
 <li> <a href = "https://github.com/Narvaal/Coromine/wiki/Elaboração-do-diagrama-de-Casos-de-Uso"> Diagrama de Casos de Uso </a>
 <li> <a href = "https://github.com/Narvaal/Coromine/wiki/Diagrama-de-Classe-de-Domínio"> Diagrama de Classe de Domínio </a>
 <li> <a href = "https://github.com/Narvaal/Coromine/wiki/Diagramas-de-Sequência-iniciais"> Diagrama de Sequência Inicial </a>
-<li> <a href = "https://github.com/Narvaal/Coromine/wiki/Especificação-de-Cenário-de-Caso-de-Uso"> Diagrama de Sequência Detalhado </a>
+<li> <a href = "https://github.com/Narvaal/Coromine/wiki/Diagramas-de-Sequência-Detalhado"> Diagrama de Sequência Detalhado </a>
 </ul>
 
 ## Prototipagem
