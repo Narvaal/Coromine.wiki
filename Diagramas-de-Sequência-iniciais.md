@@ -16,24 +16,19 @@
 
 ## Solicitar cadastro
 ![](https://cdn.discordapp.com/attachments/818198005211594752/848697933532627004/unknown.png)
-## Validar cadastro
+
 
 # Nathan Silva Macena
 
-## Solicitar equipamento
+## Atender solicitação de equipamento
 ![](https://cdn.discordapp.com/attachments/818198005211594752/846121303849435156/unknown.png)
 
-## Realizar solicitação de equipamento
+
 
 # Pedro Unello Neto
 
-## Solicitar recolhimento
 
-
-## Realizar solicitação de recolhimento
+## Atender solicitação de recolhimento
 ![](https://cdn.discordapp.com/attachments/818198005211594752/846128551022559252/unknown.png)
 
-## Gerar conta
 
-
-## Realizar inspeção
