@@ -24,13 +24,13 @@ https://www.figma.com/file/D95JLASDpHOQH7PwdA1vWn/Nathan?node-id=1%3A7
 ![](atende-soli-equip-fa1.gif)
 ### Fluxo Alternativo – Passo 5 – Solicitação rejeitada
 ![](atende-soli-equip-fa2.gif)
-### Fluxo Alternativo – Passo 8 – Data prevista de entrega inválida
+### Fluxo Alternativo – Passo 7 – Data prevista de entrega inválida
 ![](atende-soli-equip-fa3.gif)
-### Fluxo Alternativo – Passo 12 – Entrega não realizada
+### Fluxo Alternativo – Passo 16 – Entrega não realizada
 ![](atende-soli-equip-fa4.gif)
-### Fluxo Alternativo – Passo 14 – Não há solicitações de equipamento em estado “Aprovada – [data prevista de entrega]”
+### Fluxo Alternativo – Passo 12 – Não há solicitações de equipamento em estado “Aprovada – [data prevista de entrega]”
 ![](atende-soli-equip-fa5.gif)
-### Fluxo Alternativo – Passo 20 – Data de entrega inválida
+### Fluxo Alternativo – Passo 17 – Data de entrega inválida
 ![](atende-soli-equip-fa6.gif)
 
 # Pedro Unello Neto
