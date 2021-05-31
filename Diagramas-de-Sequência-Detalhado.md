@@ -5,7 +5,7 @@
 ### Nathan Silva Macena
 *   [Atender solicitação de equipamento](#Atender-solicitação-de-equipamento)
 ### Pedro Unello Neto
-*   [Atender solicitação de recolhimento](#Realizar-solicitação-de-recolhimento)
+*   [Atender solicitação de recolhimento](#Atender-solicitação-de-recolhimento)
 
 # Alessandro Bezerra Da Silva
 
