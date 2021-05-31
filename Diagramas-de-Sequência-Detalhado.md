@@ -24,4 +24,5 @@
 # Pedro Unello Neto
 
 ## Atender solicitação de recolhimento
-![](https://cdn.discordapp.com/attachments/818198005211594752/846128551022559252/unknown.png)
+<img src = "https://cdn.discordapp.com/attachments/818198005211594752/848851095836033064/Capturar2.PNG">
+<img src = "https://cdn.discordapp.com/attachments/818198005211594752/848850524525821963/Capturar.PNG">
