@@ -9,7 +9,7 @@
 # Alessandro Bezerra Da Silva
 
 ## Solicitar cadastro
-![](https://cdn.discordapp.com/attachments/818198005211594752/848695160913133578/unknown.png)
+![](https://cdn.discordapp.com/attachments/818198005211594752/848904844340887592/unknown.png)
 
 # Nathan Silva Macena
 
