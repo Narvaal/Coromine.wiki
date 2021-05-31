@@ -33,7 +33,7 @@ https://www.figma.com/file/D95JLASDpHOQH7PwdA1vWn/Nathan?node-id=1%3A7
 
 # Pedro Unello Neto
 ## Realizar solicitação de recolhimento
-###Link = https://www.figma.com/file/4rwVxtKmfXbFG4ZbFldKaT/Pedro?node-id=27%3A13
+### Link = https://www.figma.com/file/4rwVxtKmfXbFG4ZbFldKaT/Pedro?node-id=27%3A13
 
 ## Fluxo Principal
 ### Passo 1 - Dep. Logística busca solicitações de recolha dos equipamentos alugados
