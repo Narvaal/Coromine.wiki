@@ -1,7 +1,7 @@
 # Diagrama de Classe de Domínio
 ## Diagrama completo
 
-<img src = "Diagrama-classes-ini.jpg">
+<img src = "Diagrama-classes-ini1.jpg">
 
 <br>
 <br>
