@@ -2,16 +2,10 @@
 ## Protótipos:
 ### Alessandro Bezerra Da Silva
 *   [Solicitar cadastro](#Solicitar-cadastro)
-*   [Validar cadastro](#Validar-cadastro)
 ### Nathan Silva Macena
-*   [Solicitar equipamento](#Solicitar-equipamento)
-*   [Realizar solicitação de equipamento](#Realizar-solicitação-de-equipamento)
+*   [Atender solicitação de equipamento](#Atender-solicitação-de-equipamento)
 ### Pedro Unello Neto
-*   [Solicitar recolhimento](#Solicitar-recolhimento)
-*   [Realizar solicitação de recolhimento](#Realizar-solicitação-de-recolhimento)
-*   [Gerar conta](#Gerar-conta)
-*   [Realizar inspeção](#Realizar-inspeção)
-
+*   [Atender solicitação de recolhimento](#Realizar-solicitação-de-recolhimento)
 # Alessandro Bezerra Da Silva
 
 ## Solicitar cadastro
@@ -21,7 +15,7 @@
 # Nathan Silva Macena
 
 ## Atender solicitação de equipamento
-![](https://cdn.discordapp.com/attachments/818198005211594752/846121303849435156/unknown.png)
+<img src = "Atender-soli-equip-seq-ini.jpg">
 
 
 
