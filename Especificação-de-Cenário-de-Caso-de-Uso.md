@@ -44,11 +44,11 @@
 
 ## Atender solicitação de recolhimento
 ### Descrição:
-<img src = "Atender-reco-equip-sum.png" height = 50% width = 50%>
+<img src = "https://cdn.discordapp.com/attachments/818198005211594752/848853631779471390/Capturar7.PNG" height = 50% width = 50%>
 
 ### Fluxo principal:
-<img src = "Atender-reco-equip-fp.PNG" height = 50% width = 50%>
+<img src = "https://cdn.discordapp.com/attachments/818198005211594752/848853644760842240/Capturar4.PNG" height = 50% width = 50%>
 
 ### Fluxos alternativos:
-<img src = "Atender-reco-equip-fa1.PNG" hegith = 50% width = 50%>
-<img src = "Atender-reco-equip-fa2.PNG" height = 50% width = 50%>
+<img src = "https://cdn.discordapp.com/attachments/818198005211594752/848853646410383380/Capturar5.PNG" height = 50% width = 50%>
+<img src = "https://cdn.discordapp.com/attachments/818198005211594752/848853650012504074/Capturar6.PNG" height = 50% width = 50%>
