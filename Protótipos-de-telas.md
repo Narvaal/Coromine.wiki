@@ -11,6 +11,8 @@
 
 ## Solicitar cadastro
 https://www.figma.com/file/sRlIfePcqQRC4x1U4ZJOYx/Cadastro?node-id=11%3A12
+### Fluxo principal / Fluxo Alternativo 
+![](https://cdn.discordapp.com/attachments/818198005211594752/848902457718341642/Mozilla-Firefox--Page-1-Cadastro-Mozilla-Firefox.gif)
 
 # Nathan Silva Macena
 
