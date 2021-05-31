@@ -17,8 +17,12 @@
 
 ## Atender solicitação de equipamento
 <img src = "Atender-soli-equip-seq-com.jpg">
-<img src = "Atender-soli-equip-seq-com1.jpg">
-<img src = "Atender-soli-equip-seq-com2.jpg">
+
+### Devido ao tamanho do diagrama, não foi possível realizar um print em boa qualidade, portanto logo abaixo está o link para o pdf deste diagrama.
+
+https://github.com/Narvaal/Coromine/blob/main/Atender-soli-equip-seq-com.pdf
+
+### Diagrama de projeto
 <img src = "Atender-soli-equip-seq-classes.jpg">
 
 # Pedro Unello Neto
