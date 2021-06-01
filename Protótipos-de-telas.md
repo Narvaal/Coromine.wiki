@@ -44,14 +44,14 @@ https://www.figma.com/file/D95JLASDpHOQH7PwdA1vWn/Nathan?node-id=1%3A7
 ![](https://cdn.discordapp.com/attachments/818198005211594752/848857826495299594/Desktop-2021.05.31-06.27.31.04.gif)
 ### Passo 5 - Dep. Logística verifica possibilidade de realizar a recolha e aprova a solicitação
 ![](https://cdn.discordapp.com/attachments/818198005211594752/848857830857637938/Desktop-2021.05.31-06.28.52.05.gif)
-### Passo 8 - Dep. Logística faz as condições propostas (data, horário, local) para recolhimento
+### Passo 6 - Dep. Logística faz as condições propostas (data, horário, local) para recolhimento
 ![](https://cdn.discordapp.com/attachments/818198005211594752/848857827283042334/Desktop-2021.05.31-06.30.24.06.gif)
-### Passo 13 - Dep. Logística atualiza as condições de recolha (data, horário, local), de acordo com as condições presentes quando o equipamento foi recolhido
+### Passo 11 - Dep. Logística atualiza as condições de recolha (data, horário, local), de acordo com as condições presentes quando o equipamento foi recolhido
 ![](https://cdn.discordapp.com/attachments/818198005211594752/848857812007125033/Desktop-2021.05.31-06.30.34.07.gif)
 
 
 ## Fluxos Alternativos
 ### Passo 2 - Sistema não possui solicitações de recolhimento a mostrar
 ![](https://cdn.discordapp.com/attachments/818198005211594752/848857821768712232/Desktop-2021.05.31-06.31.31.08.gif)
-### Passo 9 - Condições dadas são inválidas
+### Passo 7 - Condições dadas são inválidas
 ![](https://cdn.discordapp.com/attachments/818198005211594752/848857823033950238/Desktop-2021.05.31-06.31.54.09.gif)
